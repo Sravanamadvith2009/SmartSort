@@ -9,7 +9,8 @@ from google.genai import types
 # ==========================================
 # 1. CONFIGURATION
 # ==========================================
-GEMINI_API_KEY = "AQ.Ab8RN6LImo3tid7N_iov1ad__FkUW5_g4x737tZc48xZ-2kguQ"
+import os
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
 
 client = genai.Client(api_key=GEMINI_API_KEY)
 
